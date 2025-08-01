@@ -1,112 +1,144 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>EcoSolar</title>
   <style>
+    :root {
+      --verde-oscuro: #2e3e29;
+      --verde-claro: #7bb274;
+      --amarillo: #f5cb5c;
+      --fondo: #fdfaf6;
+      --texto: #333;
+    }
     body {
-      font-family: Arial, sans-serif;
-      background-color: #fefae0;
-      color: #333;
+      font-family: 'Segoe UI', sans-serif;
       margin: 0;
       padding: 0;
+      background-color: var(--fondo);
+      color: var(--texto);
     }
     header {
-      background-color: #d4a373;
-      padding: 1em;
+      background-color: var(--verde-oscuro);
+      color: white;
       text-align: center;
+      padding: 2rem 1rem;
     }
-    header img {
-      height: 100px;
+    .logo {
+      width: 120px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #00000055;
     }
-    h1 {
-      margin-top: 0.5em;
-      color: #283618;
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: var(--amarillo);
+      flex-wrap: wrap;
     }
-    .section {
-      padding: 1.5em;
-      border-bottom: 1px solid #ccc;
+    nav button {
+      background: none;
+      border: none;
+      color: var(--verde-oscuro);
+      padding: 1rem;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: background 0.3s;
     }
-    .section h2 {
-      color: #606c38;
+    nav button:hover {
+      background-color: #ffeaa7;
     }
-    ul {
-      margin-top: 0.5em;
+    section {
+      display: none;
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+    section.active {
+      display: block;
+    }
+    footer {
+      background-color: var(--verde-claro);
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
     }
   </style>
 </head>
 <body>
   <header>
-    <img src="df12e963-6536-4832-b4d8-7f681bd71a83.png" alt="Logo de EcoSolar">
+    <img class="logo" src="https://chat.openai.com/_next/image?url=https%3A%2F%2Ffiles.oaiusercontent.com%2Ffile-GfuNLhgXTfvSNEzTT5VZLW%2Fdf12e963-6536-4832-b4d8-7f681bd71a83.png&w=384&q=75" alt="EcoSolar Logo">
     <h1>EcoSolar</h1>
-    <p>Ventilador ecológico con energía solar</p>
+    <p>Innovación ecológica con materiales reciclados y energía solar</p>
   </header>
 
-  <section class="section">
-    <h2>Objetivo de Desarrollo Sostenible</h2>
-    <p>Contribuir al ODS 13: Acción por el clima, promoviendo el uso de energías limpias y la reutilización de materiales.</p>
+  <nav>
+    <button onclick="showSection('inicio')">Inicio</button>
+    <button onclick="showSection('que-es')">¿Qué es?</button>
+    <button onclick="showSection('beneficios')">Beneficios</button>
+    <button onclick="showSection('inversion')">Inversión</button>
+    <button onclick="showSection('taller')">Taller</button>
+    <button onclick="showSection('contacto')">Contacto</button>
+  </nav>
+
+  <section id="inicio" class="active">
+    <h2>Bienvenidos a EcoSolar</h2>
+    <p>Un proyecto que busca cuidar el planeta con innovación. Nuestro ventilador ecológico está hecho con botellas recicladas y funciona con energía solar.</p>
   </section>
 
-  <section class="section">
-    <h2>Meta SMART</h2>
-    <p>En un mes, lograr que al menos 30 personas participen en un taller donde conozcan y usen el ventilador solar y adopten una acción sustentable.</p>
+  <section id="que-es">
+    <h2>¿Qué es EcoSolar?</h2>
+    <p>Es un ventilador ecológico hecho con materiales reciclados y energía solar. Ayuda a disminuir la basura plástica y promueve energías limpias.</p>
   </section>
 
-  <section class="section">
-    <h2>Usuarios Beneficiados</h2>
-    <p>Comunidad escolar (estudiantes, docentes y familias) de zonas con calor constante.</p>
-  </section>
-
-  <section class="section">
-    <h2>Explicación del Proyecto</h2>
-    <p>EcoSolar es un ventilador hecho con aspas de botellas recicladas y un motor alimentado por un panel solar. Ayuda a reducir el calor y a reutilizar plástico.</p>
-  </section>
-
-  <section class="section">
-    <h2>Beneficios para la Comunidad</h2>
+  <section id="beneficios">
+    <h2>Beneficios para la comunidad</h2>
     <ul>
       <li>Reduce el uso de energía eléctrica</li>
-      <li>Promueve la conciencia ambiental</li>
-      <li>Disminuye el desperdicio de plástico</li>
+      <li>Reutiliza botellas de plástico</li>
+      <li>Conciencia ecológica para niños y jóvenes</li>
+      <li>Apoya los Objetivos de Desarrollo Sostenible</li>
     </ul>
   </section>
 
-  <section class="section">
-    <h2>Inversión y Recursos</h2>
+  <section id="inversion">
+    <h2>Inversión y materiales</h2>
     <ul>
-      <li>Panel solar (comprado)</li>
-      <li>Motor (comprado)</li>
-      <li>Botellas recicladas</li>
-      <li>Cartón, silicón, cables</li>
+      <li>Motor pequeño: comprado</li>
+      <li>Panel solar: comprado</li>
+      <li>Botellas de plástico: recicladas</li>
+      <li>Cartón, cinta, tijeras y silicón: aportados</li>
     </ul>
   </section>
 
-  <section class="section">
-    <h2>Hitos del Proyecto</h2>
-    <ul>
-      <li>Diseño y pruebas del prototipo</li>
-      <li>Compra de materiales clave</li>
-      <li>Organización de taller comunitario</li>
-    </ul>
+  <section id="taller">
+    <h2>Taller de acción social</h2>
+    <p>Se llevará a cabo en una comunidad escolar. Se invitará a 30 personas a crear su propio ventilador ecológico con materiales reciclados.</p>
+    <p><strong>Fecha:</strong> Por definir</p>
+    <p><strong>Duración:</strong> 2 horas</p>
+    <p><strong>Materiales:</strong> Incluidos</p>
   </section>
 
-  <section class="section">
-    <h2>Impacto Social</h2>
-    <p>Inspiró a la comunidad a adoptar hábitos sustentables y valorar soluciones ecológicas caseras.</p>
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p><strong>Lugar:</strong> Comunidad educativa local</p>
+    <p><strong>Email:</strong> ecosolar.proyecto@gmail.com</p>
+    <p><strong>Instagram:</strong> @ecosolar.mx</p>
   </section>
 
-  <section class="section">
-    <h2>Aprendizajes del Equipo</h2>
-    <p>Valoramos más el trabajo en equipo, el poder de la creatividad y el impacto de pequeñas acciones ambientales.</p>
-  </section>
+  <footer>
+    <p>© 2025 EcoSolar - Proyecto con impacto ecológico y social</p>
+  </footer>
 
-  <section class="section">
-    <h2>Datos de Contacto y Aplicación</h2>
-    <p><strong>Lugar:</strong> Comunidad escolar local<br>
-    <strong>Día y hora:</strong> A definir en acuerdo con la escuela<br>
-    <strong>Participantes:</strong> Al menos 30 personas</p>
-  </section>
-
+  <script>
+    function showSection(id) {
+      document.querySelectorAll('section').forEach(section => {
+        section.classList.remove('active');
+      });
+      document.getElementById(id).classList.add('active');
+    }
+  </script>
 </body>
 </html>
+
